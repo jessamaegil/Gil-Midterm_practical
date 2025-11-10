@@ -1,0 +1,35 @@
+{
+    "admin": {
+        "password_hash": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "role": "admin"
+    },
+    "user": {
+        "password_hash": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "role": "user"
+    },
+    "giljessamae": {
+        "password_hash": "$2y$10$NZtfaGiZWKIP6m0K0qBagel8nVtjhPAx5b4X7TKuvkJ7MxBVvHF6a",
+        "role": "user",
+        "email": "jessamaegil@smcbi.edu.ph"
+    },
+    "jessa": {
+        "password_hash": "$2y$10$qHa\/Am3JAYmZ9hnY2hwhLOEwXtUU9opP8wRwAjLxlbf4F.QVeLHS.",
+        "role": "user",
+        "email": "jessamaegil@smcbi.edu.ph"
+    },
+    "szam": {
+        "password_hash": "$2y$10$SNHTAa48c7ALQzhqfCcegukUyBPeRuTJKtcblFyKq22wAF0ph1i.6",
+        "role": "user",
+        "email": "jessamaegil@smcbi.edu.ph"
+    },
+    "jmg": {
+        "password_hash": "$2y$10$7xBy2W.eQkcheNL09aQw1eUVY3T9423PbLw4vw1H8BqEtMgrQ97nG",
+        "role": "user",
+        "email": "jessamaegil@smcbi.edu.ph"
+    },
+    "admin123": {
+        "password_hash": "$2y$10$6h7JeyJhvqAGOY48H4OFC.b7vztwXJebqtCkSRdbAWU01ZATHFTeu",
+        "role": "user",
+        "email": "jessamaegil@smcbi.edu.ph"
+    }
+}
